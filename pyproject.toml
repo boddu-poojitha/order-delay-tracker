@@ -1,0 +1,21 @@
+[project]
+name = "order-delay-tracker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "boddu-poojitha", email = "boddupoojitha1@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "polars>=2.2.0",
+    "psycopg[binary]>=3.3.11",
+    "sqlalchemy>=2.1.10",
+]
+
+[project.scripts]
+order-delay-tracker = "order_delay_tracker:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

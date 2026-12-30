@@ -1,0 +1,5 @@
+supplier,total_orders,late_orders,late_pct,avg_late_days,extra_cost
+Delta Supplies,47,38,80.9,8.5,112900
+Beta Metals,46,28,60.9,5.4,51661
+Gamma Alloys,56,33,58.9,2.9,32875
+Alpha Steel,51,18,35.3,1.5,10313
